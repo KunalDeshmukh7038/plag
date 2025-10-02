@@ -1,0 +1,8 @@
+
+{
+    "java.debug.settings.onBuildFailureProceed": true,
+
+    "java.project.referencedLibraries": [
+        "pdfbox-app-2.0.33.jar"
+    ]
+}

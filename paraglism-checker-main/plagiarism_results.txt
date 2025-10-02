@@ -1,0 +1,5 @@
+Plagiarism Report
+Similarity: 40%
+Grammar Accuracy: 100%
+Word Count: 69
+Readability Score: 136.80
